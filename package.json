@@ -42,8 +42,8 @@
     "puppeteer": "^25.19.0"
   },
   "devDependencies": {
-    "@sequencemedia/eslint-config-standard": "0.4.5",
-    "@sequencemedia/eslint-config-typescript": "0.2.17",
+    "@sequencemedia/eslint-config-standard": "0.4.6",
+    "@sequencemedia/eslint-config-typescript": "0.2.18",
     "@types/chai": "^5.2.3",
     "@types/debug": "^4.1.13",
     "@types/mocha": "^10.0.10",
