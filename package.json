@@ -42,14 +42,14 @@
     "puppeteer": "^25.19.0"
   },
   "devDependencies": {
-    "@sequencemedia/eslint-config-standard": "0.4.8",
-    "@sequencemedia/eslint-config-typescript": "0.2.21",
+    "@sequencemedia/eslint-config-standard": "0.4.9",
+    "@sequencemedia/eslint-config-typescript": "0.2.22",
     "@types/chai": "^5.2.3",
     "@types/debug": "^4.1.13",
     "@types/mocha": "^10.0.10",
     "@types/puppeteer": "^7.0.4",
     "eslint": "10.16.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "husky": "^9.1.7"
   },
   "imports": {
