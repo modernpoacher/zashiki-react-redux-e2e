@@ -43,7 +43,7 @@
   },
   "devDependencies": {
     "@sequencemedia/eslint-config-standard": "0.4.14",
-    "@sequencemedia/eslint-config-typescript": "0.2.30",
+    "@sequencemedia/eslint-config-typescript": "0.2.31",
     "@types/chai": "^5.2.3",
     "@types/debug": "^4.1.13",
     "@types/mocha": "^10.0.10",
