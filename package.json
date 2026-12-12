@@ -48,7 +48,7 @@
     "@types/debug": "^4.1.13",
     "@types/mocha": "^10.0.10",
     "@types/puppeteer": "^7.0.4",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "globals": "^17.15.0",
     "husky": "^9.1.7"
   },
